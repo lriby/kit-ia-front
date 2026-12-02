@@ -2,6 +2,7 @@
 # Para acrescentar, escreva uma linha nova começando com "- ".
 
 ## Nunca entra
+- Qualquer coisa de paciente: nome, contato, queixa, exame, agendamento, pagamento.
 - Fofoca e comentários sobre a vida de outras pessoas.
 - Desabafos irritados e julgamentos sobre alguém.
 - Conversa de rotina (bom dia, figurinha, "ok", "chegou?").

@@ -9,8 +9,8 @@ Página de 30 segundos com o formato do dia. Falar com {{NOME}} em português, s
 
 ## 1. Juntar (nesta ordem)
 1. `~/Cerebro/Quente.md`: agenda da semana, combinados abertos, quem a pessoa está esperando. Conferir a data com `date`. Se o Quente.md tem mais de 1 dia, avisar na resposta.
-2. Google Agenda: hoje e amanhã (00:00 de hoje até 23:59 de amanhã), só das agendas as agendas da seção Google de `~/Cerebro/CLAUDE.md`.
-3. Gmail: não lidos dos últimos 2 dias, pelo critério o critério da seção Google de `~/Cerebro/CLAUDE.md`, ignorando promoção, notícia e aviso automático. Interessam pedidos de pessoas e vencimentos reais.
+2. Google Agenda: hoje e amanhã (00:00 de hoje até 23:59 de amanhã), só as agendas da seção Google de `~/Cerebro/CLAUDE.md`.
+3. Gmail: não lidos dos últimos 2 dias, pelo critério da seção Google de `~/Cerebro/CLAUDE.md`, ignorando promoção, notícia e aviso automático. Interessam pedidos de pessoas e vencimentos reais.
 4. Juntar a agenda do Google com a do Quente.md. Compromisso que só está no Quente.md entra no desenho (hora sem duração: ponto pequeno).
 
 Não há acesso ao WhatsApp. Dizer isso em uma linha no fim se algo pode ter ficado de fora.
@@ -24,7 +24,7 @@ Partir de `assets/modelo.html` (já traz a fonte embutida, o visual e o desenho 
 
 ## 4. Publicar: sempre o mesmo artefato
 - A URL fica em `artefato.txt` (nesta pasta). Se existe: publicar com `action: publish`, `url` dessa URL e o mesmo arquivo. Ler antes (`action: read`) se a conversa ainda não leu nem publicou esse artefato.
-- Sem a ferramenta de publicar páginas (Artifact) nesta conversa: gravar o HTML em `~/Cerebro/paginas/bomdia.html` (mesmo arquivo sempre, substituindo) e abrir no navegador (`open` no Mac, `start` no Windows).
+- Sem a ferramenta de publicar páginas (Artifact) nesta conversa: gravar o HTML em `~/Cerebro/paginas/bomdia.html` (mesmo arquivo sempre, substituindo) e abrir no navegador (`open` no Mac, `start` no Windows). Comece o arquivo por `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">` (o modelo não traz esse começo e, sem ele, os acentos saem trocados no Safari).
 - Se `artefato.txt` não existe (primeira vez) ou a URL não abre mais: publicar um novo (ícone `sun`) e gravar a URL em `artefato.txt`.
 - Nunca criar outro artefato além desse e nunca apagar sem a pessoa pedir.
 

@@ -48,7 +48,7 @@ Partir de `assets/modelo.html` (mesmo visual do /bomdia; o conteúdo dele é só
 
 ## 6. Publicar: sempre o mesmo artefato
 - A URL fica em `artefato.txt` (nesta pasta). Se existe: publicar com `action: publish`, `url` dessa URL; ler antes (`action: read`) se a conversa ainda não leu nem publicou esse artefato.
-- Sem a ferramenta de publicar páginas (Artifact) nesta conversa: gravar o HTML em `~/Cerebro/paginas/sextou.html` (mesmo arquivo sempre, substituindo) e abrir no navegador (`open` no Mac, `start` no Windows).
+- Sem a ferramenta de publicar páginas (Artifact) nesta conversa: gravar o HTML em `~/Cerebro/paginas/sextou.html` (mesmo arquivo sempre, substituindo) e abrir no navegador (`open` no Mac, `start` no Windows). Comece o arquivo por `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">` (o modelo não traz esse começo e, sem ele, os acentos saem trocados no Safari).
 - Se não existe (primeira vez) ou a URL não abre mais: publicar um novo (ícone `calendar`) e gravar a URL em `artefato.txt`.
 - Nunca apagar o artefato sem a pessoa pedir. A semana anterior não se perde: está na nota do Cérebro.
 

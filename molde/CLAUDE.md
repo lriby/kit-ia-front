@@ -41,7 +41,7 @@ Este é o segundo cérebro de {{NOME}}. O mapa das pastas está no `README.md`; 
 - O Cérebro **lê** o Google. Enviar e-mail, criar ou mudar evento, mexer no Drive: só quando a pessoa pedir, e confirmando antes.
 
 ## WhatsApp
-- Lido só no "fecha o dia", pelas conversas de `.sistema/whatsapp-conversas.txt` e com as regras de `.sistema/whatsapp-filtro.txt`. "Inclui/tira a conversa X": edite esse arquivo (nome exato; para conferir, `python3 -I .sistema/extrair-whatsapp.py --listar 150`).
+- Lido só no "fecha o dia", pelas conversas de `.sistema/whatsapp-conversas.txt` e com as regras de `.sistema/whatsapp-filtro.txt`. "Inclui/tira a conversa X": edite esse arquivo (nome exato; para conferir, `python3 -I .sistema/extrair-whatsapp.py --buscar "parte do nome"`). Conversa com paciente nunca entra na lista.
 - Nunca enviar mensagem.
 
 ## Organizar

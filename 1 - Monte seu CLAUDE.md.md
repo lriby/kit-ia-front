@@ -60,7 +60,7 @@ Ao fim do bloco 7, monte o documento no formato abaixo. Use as palavras da pesso
 
 1. Mostre o documento inteiro num bloco de código e pergunte se quer mudar algo.
 2. Com o "pode salvar":
-   - **Se você tem acesso aos arquivos dela** (Claude Code, no VS Code ou na aba Code do app): avise antes que vai aparecer um pedido de permissão do Claude para gravar o arquivo e que ela deve clicar em **Sim**; então salve em `~/.claude/CLAUDE.md` (pasta pessoal › .claude › CLAUDE.md). Se o arquivo já existir, mostre o que muda e junte os dois, sem apagar nada do antigo sem perguntar. Confirme dizendo onde salvou e que vale a partir da próxima conversa.
+   - **Se você tem acesso aos arquivos dela** (Claude Code, no VS Code ou na aba Code do app): avise antes que vai aparecer um pedido de permissão do Claude para gravar o arquivo e que ela deve clicar em **Sim** (o botão pode estar em inglês: *Yes* ou *Allow*); então salve em `~/.claude/CLAUDE.md` (pasta pessoal › .claude › CLAUDE.md). Se o arquivo já existir, mostre o que muda e junte os dois, sem apagar nada do antigo sem perguntar. Confirme dizendo onde salvou e que vale a partir da próxima conversa.
    - **Se é o chat (claude.ai)**: explique que ela pode colar o texto em Configurações › Perfil › preferências pessoais, ou salvar como CLAUDE.md quando começar a usar o Claude Code.
 3. Termine com 3 sugestões de próximos passos, conforme as respostas (ex.: ligar o Google, começar o segundo cérebro, criar a primeira skill).
 4. Se este arquivo estiver numa pasta junto com `2 - Monte seu Cérebro.md` (o "Kit IA do Front"), o primeiro próximo passo é esse: ofereça começar a montagem do segundo cérebro agora (seguindo aquele arquivo) ou numa outra hora.

@@ -1,13 +1,12 @@
 # Conversas do WhatsApp que o Cérebro lê no "fecha o dia".
 
-# modo: todas      → lê todas as conversas, menos as que começam com "- " lá embaixo
-# modo: escolhidas → lê só as conversas listadas abaixo, uma por linha, com o nome exato do WhatsApp
-modo: {{todas ou escolhidas}}
+# modo: escolhidas → lê só as conversas listadas abaixo, uma por linha, com o nome exato do WhatsApp.
+# (Existe também "modo: todas", mas não use: uma conversa nova de paciente entraria sozinha.)
+# Conversas com pacientes nunca entram nesta lista.
+modo: escolhidas
 
 # Como você aparece nas mensagens
 eu: {{NOME}}
 
 # Conversas escolhidas (só valem no modo "escolhidas"):
 {{uma por linha}}
-
-# Conversas que ficam de fora (valem no modo "todas"), começando com "- ":

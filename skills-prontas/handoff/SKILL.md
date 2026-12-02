@@ -13,7 +13,8 @@ Quando acionado, gere um documento markdown completo que permita retomar o traba
 - Não invente nada que não aconteceu na conversa.
 - O documento precisa ser autossuficiente: quem ler só ele deve conseguir continuar o trabalho.
 - Inclua números, nomes e decisões reais. Nada genérico.
-- Gere o documento como um arquivo `.md` para download.
+- Nunca inclua dados que identifiquem pacientes (nome, contato, CPF, exames ligados a alguém): descreva o caso sem identificação.
+- Onde salvar: no Claude Code (VS Code ou aba Code do app), grave como `HANDOFF.md` na pasta aberta; se já existir um, não apague o que está lá: ponha este handoff no topo, com a data, e mantenha as pendências antigas. No chat (claude.ai), gere o arquivo `.md` para download.
 
 ## Estrutura do documento
 

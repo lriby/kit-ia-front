@@ -9,7 +9,8 @@ Quando acionado, siga este fluxo:
 
 ## Passo 0: Cuidado com os dados do paciente (LGPD)
 
-- Se a transcrição trouxer CPF, telefone, e-mail ou endereço do paciente, não repita no prontuário e avise em uma linha: "da próxima vez, dá para tirar esses dados antes de colar".
+- Se a transcrição trouxer sobrenome, CPF, telefone, e-mail ou endereço do paciente, não repita no prontuário e avise em uma linha: "da próxima vez, dá para tirar esses dados antes de colar".
+- Do nome, use só o primeiro nome (nunca o nome completo): o nome completo a nutricionista põe depois, no sistema do consultório.
 - Não grave a transcrição nem o prontuário em arquivo ou no segundo cérebro: o prontuário vai para o sistema do consultório.
 - Lembre, só na primeira vez da conversa: gravar a consulta pede o consentimento do paciente.
 
@@ -36,7 +37,7 @@ Gere o prontuário como texto diretamente na conversa, sem criar arquivo.
 - Prefira bullet points a texto corrido sempre que houver dois ou mais itens.
 - Quando houver informação suficiente sobre recordatório alimentar ou rotina (horários, refeições, treinos por dia da semana), monte uma tabela com os dias da semana.
 - Sempre escolha a formatação que deixar a informação mais clara e fácil de consultar.
-- Inclua o nome do paciente no cabeçalho sempre que mencionado na transcrição.
+- No cabeçalho, só o primeiro nome do paciente, se mencionado na transcrição.
 
 ---
 
@@ -44,7 +45,7 @@ Gere o prontuário como texto diretamente na conversa, sem criar arquivo.
 
 **Prontuário — Primeira Consulta**
 **Data:** [data mencionada ou deixar em branco]
-**Paciente:** [nome completo, se mencionado]
+**Paciente:** [só o primeiro nome, se mencionado]
 
 ---
 
@@ -148,7 +149,7 @@ Qualquer informação relevante que não se encaixa nos tópicos acima.
 
 **Prontuário — Retorno**
 **Data:** [data mencionada ou deixar em branco]
-**Paciente:** [nome completo, se mencionado]
+**Paciente:** [só o primeiro nome, se mencionado]
 
 ---
 

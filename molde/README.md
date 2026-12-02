@@ -33,7 +33,7 @@ Na raiz:
 4. **Rotinas.** "Bom dia" (página com o dia), "fecha o dia" (diário), "sextou" (página com a semana que passou), "revisão da semana" (arrumação) e "painel" (página com prioridades, projetos e tarefas).
 5. **Tarefas.** Ficam como caixinhas `- [ ]` dentro das notas dos projetos e em "Tarefas soltas" do `Quente.md`. Marque à mão ou diga ao Claude "feito: …".
 6. **Perguntar.** "O que eu sei sobre X?", "o que tenho essa semana?", "quando decidi Y?".
-7. **Nada se perde.** Toda versão de toda nota fica guardada. Se algo sumir, peça ao Claude para recuperar.
+7. **Nada se perde.** Toda versão de toda nota fica guardada. Se algo sumir, peça ao Claude para recuperar. As notas ficam na sua nuvem (iCloud, OneDrive ou Google Drive), que é a cópia de segurança; o histórico de versões fica neste computador. Se o seu Cérebro não está numa pasta de nuvem, peça ao Claude: "põe meu cérebro na nuvem".
 
 ## O que não entra
 - Senhas, documentos, dados de cartão.

@@ -1,7 +1,7 @@
 ---
 tipo: pessoa
 criado: AAAA-MM-DD
-relacao:             # familia, amigo, trabalho, cliente, parceiro
+relacao:             # familia, amigo, trabalho, parceiro, fornecedor (paciente não entra)
 ---
 
 # Nome

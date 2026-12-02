@@ -13,12 +13,12 @@ Pasta do Cérebro: `~/Cerebro`. Dia combinado: {{dia e hora}}.
 3. Agenda: o que vem nos próximos 7 dias.
 4. Grave `diario/AAAA-MM-DD Revisão semanal.md` (modelo `modelos/revisao-semanal.md`) com:
    - **A semana que passou**: 5 a 8 linhas.
-   - **Propostas**, cada uma numa caixa `- [ ]`: para onde vai cada nota de `0-entrada`; projetos parados há mais de 14 dias (arquivar ou retomar?); projetos concluídos (arquivar); notas sem ligação; pessoas para retomar contato.
+   - **Propostas**, numeradas (1, 2, 3…), cada uma numa caixa `- [ ]`: para onde vai cada nota de `0-entrada`; projetos parados há mais de 14 dias (arquivar ou retomar?); projetos concluídos (arquivar); notas sem ligação; pessoas para retomar contato.
    - **Próxima semana**: dias cheios e **3 prioridades sugeridas** (a pessoa decide).
-5. Responda: "Rascunho pronto em [[AAAA-MM-DD Revisão semanal]]. Marque as caixas que concorda (no Obsidian, clique nelas) e me diga *aplica a revisão*." Não mova nada nesta etapa.
+5. Responda: "Rascunho pronto em [[AAAA-MM-DD Revisão semanal]]. Me diga os números que você aprova (ex.: *aplica a 1 e a 3*) ou *aplica tudo*. Se preferir, marque as caixas na nota e diga *aplica a revisão*." Não mova nada nesta etapa.
 
 ## Aplicar ("aplica a revisão")
-1. Leia o rascunho mais recente. Faça só as caixas marcadas (ou todas, se a pessoa disser "aplica tudo").
+1. Leia o rascunho mais recente. Faça só as caixas marcadas ou os números que a pessoa disse (ou todas, se ela disser "aplica tudo").
 2. Mover com `git mv`; arquivar em `4-arquivo/<pasta de origem>/`; nunca apagar. Acerte as ligações.
 3. Marque no rascunho o que foi feito (`- [x] ... feito`).
 4. `cd ~/Cerebro && git add -A && git commit -m "Revisão semanal AAAA-MM-DD"`.

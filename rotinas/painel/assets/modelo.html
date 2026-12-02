@@ -69,6 +69,7 @@ h2 span{color:var(--soft);font-weight:400}
 .box{background:var(--card);border:1px solid var(--edge);border-radius:14px;padding:18px}
 .tasks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .tasks li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:10px;align-items:start}
+.tasks li.empty{display:block}
 .tasks .ck{width:15px;height:15px;border:1.6px solid var(--grey);border-radius:4px;margin-top:3px}
 .tasks .cd{font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;padding:1px 8px;border-radius:999px;background:var(--wash);color:var(--soft)}
 .tasks .cd.late{background:var(--t1);color:var(--c1)}
@@ -163,7 +164,7 @@ var NS='http://www.w3.org/2000/svg';
 var DIAS=['dom','seg','ter','qua','qui','sex','sáb'];
 var DIAS_L=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
 var MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
-function dt(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
+function dt(s){var p=String(s||'').split('-'),y=+p[0],m=+p[1]||12;return new Date(y,m-1,+p[2]||new Date(y,m,0).getDate());}
 var HOJE=dt(D.hoje);
 function dias(s){return Math.round((dt(s)-HOJE)/864e5);}
 function add(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x;}
@@ -278,6 +279,6 @@ var t=el('text',{x:p[0],y:p[1]-1,'text-anchor':'middle','font-size':12,'font-wei
 var t2=el('text',{x:p[0],y:p[1]+13,'text-anchor':'middle','font-size':10,fill:op>.6?'var(--card)':'var(--soft)'},g);t2.textContent=idade<=0?'hoje':(idade===1?'ontem':'há '+idade+'d');});
 document.getElementById('legend').innerHTML='<span><i style="background:var(--ink)"></i>mexida esta semana</span><span><i style="background:var(--ink);opacity:.3"></i>esquecida há 2+ semanas</span>';
 
-document.getElementById('foot').textContent='Gerado do seu Cérebro em '+at.getDate()+'/'+(at.getMonth()+1)+' às '+at.getHours()+'h'+String(at.getMinutes()).padStart(2,'0')+'. Para marcar algo como feito, marque a caixinha no Obsidian ou diga ao Claude “feito: …”. Para atualizar: “atualiza o painel”.';
+document.getElementById('foot').textContent='Gerado do seu Cérebro em '+at.getDate()+'/'+(at.getMonth()+1)+' às '+at.getHours()+'h'+String(at.getMinutes()).padStart(2,'0')+'. Para marcar algo como feito, marque a caixinha na nota ou diga ao Claude “feito: …”. Para atualizar: “atualiza o painel”.';
 })();
 </script>

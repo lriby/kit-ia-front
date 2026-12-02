@@ -22,7 +22,7 @@ O usuário vai fornecer um prontuário — gerado pelo skill de prontuário ou e
 Selecione apenas o que o paciente precisa saber. Não inclua anotações clínicas internas, raciocínio do nutricionista ou informações técnicas que não sejam acionáveis.
 
 **Seções obrigatórias (se houver informação):**
-- Cabeçalho com nome do paciente e data
+- Cabeçalho com o primeiro nome do paciente e a data
 - Situação atual — onde o paciente está hoje (peso, composição corporal, contexto geral), em linguagem acessível e positiva
 - Orientações — o que fazer no dia a dia (alimentação, refeições, composição de prato)
 - Suplementação — o que tomar, dose e horário
@@ -89,7 +89,7 @@ Gere um arquivo HTML completo, autocontido, sem dependências externas.
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Relatório — [Nome do Paciente]</title>
+  <title>Relatório — [Primeiro nome]</title>
   <style>
     /* Reset, variáveis, layout, cards, tipografia, animações */
   </style>
@@ -109,4 +109,7 @@ Gere um arquivo HTML completo, autocontido, sem dependências externas.
 
 ## Output
 
-Salve o arquivo como `relatorio_[nome_do_paciente].html` em `/mnt/user-data/outputs/` e apresente para download com `present_files`.
+Nome do arquivo: `relatorio_[primeiro_nome].html`.
+
+- **No Claude Code (VS Code ou aba Code do app):** na primeira vez, pergunte em que pasta do consultório ela guarda os materiais dos pacientes (ex.: Documentos › Consultório › Relatórios) e salve lá, nunca dentro do segundo cérebro (`~/Cerebro`). Diga onde salvou, em linguagem simples, e ofereça abrir no navegador para ela conferir antes de enviar.
+- **No chat (claude.ai):** gere o arquivo para download.

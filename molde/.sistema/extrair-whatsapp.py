@@ -3,20 +3,28 @@
 O que entra é decidido em whatsapp-conversas.txt: "modo: todas" (todas as conversas, menos as linhas
 que começam com "- ") ou "modo: escolhidas" (só as conversas listadas, uma por linha, com o nome exato).
 Uso: extrair-whatsapp.py <desde ISO local, ex. 2026-11-01T23:00:00> <pasta de saída> [arquivo de conversas]
-     extrair-whatsapp.py --listar [quantas]   (mostra as conversas mais recentes, para ela escolher)
+     extrair-whatsapp.py --buscar <parte do nome>   (mostra só as conversas com esse nome, para conferir a grafia)
+     extrair-whatsapp.py --listar [quantas]   (mostra as conversas mais recentes; traz nomes de todo mundo, inclusive pacientes)
 Grava partes de até 35 mil caracteres (whatsapp-01.txt, -02...). Imprime o total de mensagens.
 Sai com 2 quando não consegue ler o WhatsApp: falta Acesso Total ao Disco para o app que chamou
 (Ajustes do Sistema → Privacidade e Segurança → Acesso Total ao Disco).
-O WhatsApp em si não é tocado: os arquivos são copiados para uma pasta temporária antes da leitura.
+O WhatsApp em si não é tocado: os arquivos são copiados para a pasta temporária do sistema antes da leitura (nunca para dentro do Cérebro, que pode estar na nuvem). Use como pasta de saída ~/.cerebro-whatsapp/tmp/whatsapp.
 Áudios: transcritos aqui no Mac se houver whisper-cli + ffmpeg (opcional; modelo em ~/.cache/whisper). Sem eles, fica só "[áudio m:ss]".
-Cada transcrição fica guardada em .sistema/cache/audios/ (fora do git) e não é refeita. Sem as ferramentas, fica só "[áudio m:ss]"."""
-import shutil, sqlite3, subprocess, sys, tempfile
+Cada transcrição fica guardada em ~/.cerebro-whatsapp/cache/audios/ (fora do Cérebro e da nuvem) e não é refeita. Sem as ferramentas, fica só "[áudio m:ss]"."""
+import shutil, sqlite3, subprocess, sys, tempfile, unicodedata
 from datetime import datetime
 from pathlib import Path
 
-LISTAR = len(sys.argv) > 1 and sys.argv[1] == "--listar"
+LISTAR = len(sys.argv) > 1 and sys.argv[1] in ("--listar", "--buscar")
+BUSCA = ""
 if LISTAR:
-    QUANTAS = int(sys.argv[2]) if len(sys.argv) > 2 else 40
+    if sys.argv[1] == "--buscar":
+        BUSCA, QUANTAS = " ".join(sys.argv[2:]).strip(), 100000
+        if not BUSCA:
+            print("uso: --buscar <parte do nome da conversa>", file=sys.stderr)
+            sys.exit(1)
+    else:
+        QUANTAS = int(sys.argv[2]) if len(sys.argv) > 2 else 40
     desde, saida = datetime.now(), Path(tempfile.gettempdir()) / "wa-listar"
     config = Path("/nao-existe")
 else:
@@ -29,8 +37,12 @@ LIMITE_PARTE = 35000             # caracteres por arquivo de saída
 LIMITE_CONVERSA = 25000          # caracteres por conversa (fica o mais recente)
 PULAR = {6, 14, 15}              # evento de grupo, mensagem apagada, figurinha
 MODELO_AUDIO = Path.home() / ".cache/whisper/ggml-large-v3-turbo.bin"
-CACHE_AUDIO = Path(__file__).with_name("cache") / "audios"
+CACHE_AUDIO = Path.home() / ".cerebro-whatsapp" / "cache" / "audios"   # fora da pasta do Cérebro, que pode estar na nuvem
 ROTULO = {1: "[foto]", 2: "[vídeo]", 3: "[áudio]", 4: "[contato]", 5: "[localização]", 8: "[documento]"}
+
+def sem_acento(texto):
+    """Minúsculas e sem acento, para a busca achar 'lucia' em 'Lúcia'."""
+    return "".join(c for c in unicodedata.normalize("NFD", texto.lower()) if unicodedata.category(c) != "Mn")
 
 def transcrever(caminho):
     """Texto do áudio (cache primeiro); vazio se não der para transcrever."""
@@ -74,7 +86,7 @@ if config.exists():
             grupos.append(linha)
 
 # Copia os arquivos do WhatsApp (o app pode estar aberto; nunca se lê o original)
-tmp = Path(tempfile.mkdtemp(prefix="wa-", dir=saida.parent if saida.parent.exists() else None))
+tmp = Path(tempfile.mkdtemp(prefix="wa-"))
 try:
     try:
         for nome in ("ChatStorage.sqlite", "ContactsV2.sqlite"):
@@ -111,8 +123,14 @@ try:
         sql = """select s.ZPARTNERNAME, s.ZSESSIONTYPE, s.ZLASTMESSAGEDATE from ZWACHATSESSION s
                  where s.ZSESSIONTYPE in (0,1) and s.ZPARTNERNAME is not null and s.ZLASTMESSAGEDATE is not null
                  order by s.ZLASTMESSAGEDATE desc limit ?"""
-        for i, (nome, tipo, data) in enumerate(db.execute(sql, (QUANTAS,)), 1):
-            print(f"{i:>3}. {nome.strip()}  ({'grupo' if tipo else 'contato'}, última mensagem {datetime.fromtimestamp(data + CORE_DATA):%d/%m})")
+        achadas = 0
+        for nome, tipo, data in db.execute(sql, (QUANTAS,)):
+            if BUSCA and sem_acento(BUSCA) not in sem_acento(nome):
+                continue
+            achadas += 1
+            print(f"{achadas:>3}. {nome.strip()}  ({'grupo' if tipo else 'contato'}, última mensagem {datetime.fromtimestamp(data + CORE_DATA):%d/%m})")
+        if BUSCA and not achadas:
+            print(f"nenhuma conversa com \"{BUSCA}\" no nome")
         sys.exit(0)
 
     # Conversas que entram
@@ -203,6 +221,11 @@ try:
         blocos.append(f"{cabecalho}\n{texto}\n")
 
     if saida.exists():
+        # Só apaga a pasta de saída se ela for mesmo uma leitura antiga (só arquivos whatsapp-NN.txt)
+        estranhos = [f.name for f in saida.iterdir() if not (f.is_file() and f.name.startswith("whatsapp-") and f.suffix == ".txt")]
+        if estranhos:
+            print(f"a pasta de saída {saida} tem outros arquivos ({', '.join(estranhos[:3])}); nada foi apagado. Use uma pasta só para isso, como .sistema/tmp/whatsapp", file=sys.stderr)
+            sys.exit(2)
         shutil.rmtree(saida)
     if blocos:
         saida.mkdir(parents=True)

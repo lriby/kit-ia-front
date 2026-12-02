@@ -19,7 +19,8 @@ O que está pegando agora. Atualizado pelo Claude no "fecha o dia", no painel e 
 -
 
 ## Esperando alguém
-- Pessoa: o quê · desde AAAA-MM-DD
+Formato: `- Pessoa: o quê · desde AAAA-MM-DD`.
+-
 
 ## Tarefas soltas
 Tarefas que não são de nenhum projeto. Prazo no fim: `· até AAAA-MM-DD`.
