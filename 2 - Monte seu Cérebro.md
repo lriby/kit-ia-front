@@ -183,6 +183,13 @@ Depois: `cd "<pasta do Cérebro>" && git add -A && git commit -m "Primeiros test
 
 ## Etapa 10. Fechar
 1. Explique como abrir daqui para frente: abrir o Claude (VS Code ou aba Code do app) **na pasta Cerebro**. As regras ficam no `CLAUDE.md` de lá; ela não precisa lembrar de nada. Tire as linhas "Montagem do segundo cérebro em andamento" do `~/Cerebro/CLAUDE.md` e do `~/.claude/CLAUDE.md`.
+1b. **Se o Cérebro ficou na nuvem: deixar a pasta sempre baixada.** Explique em uma linha: "para liberar espaço, a nuvem às vezes deixa arquivos guardados só na internet; aí eu posso não conseguir ler uma nota, ou demorar. Vamos marcar a pasta Cerebro para ficar sempre no computador (são só textos, ocupam pouco)." Guie um passo por mensagem, esperando ela dizer que fez:
+   - Abra a pasta da nuvem: no Mac, Finder → barra da esquerda → **iCloud Drive**, **OneDrive** ou **Google Drive**; no Windows, Explorador de Arquivos → a nuvem na barra da esquerda. Clique com o botão direito (no Mac, Control + clique) na pasta **Cerebro**.
+   - **iCloud Drive:** **Manter baixado** (*Keep Downloaded*). Se a opção não aparecer (Mac mais antigo), siga sem isso.
+   - **OneDrive:** **Sempre manter neste dispositivo** (*Always keep on this device*).
+   - **Google Drive:** **Acesso off-line** → **Disponível off-line** (*Offline access → Available offline*). Se não aparecer, o Drive dela já guarda tudo no computador (modo "espelhar"): siga.
+   - Se o nome do botão for um pouco diferente, ela escolhe a opção com o mesmo sentido ("manter", "baixar", "off-line"). Não achou nenhuma: siga, e anote em "Pendências" do `HANDOFF.md`: "pasta Cerebro sempre baixada: diga 'deixa meu cérebro sempre baixado'".
+   - Daqui em diante, se ler uma nota falhar ou travar, peça a ela que abra a pasta Cerebro no Finder ou no Explorador (isso baixa os arquivos) e tente de novo, antes de dizer que a nota não existe.
 2. Complete `~/Cerebro/HANDOFF.md` (uma página): o que foi montado, o que ficou de fora, próximos passos e as "Pendências" (cada uma com a frase que ela pode dizer ao Claude para resolver depois).
 2b. Se existir `~/.claude/CLAUDE.md` (o manual pessoal), acrescente na tabela "Onde fica cada coisa" (ou crie a seção): `| Segundo cérebro | <onde fica, em palavras, ex.: iCloud Drive › Cerebro> (<caminho real>) | CLAUDE.md e README.md |`, e logo abaixo da tabela: `Onde uma rotina ou skill disser ~/Cerebro, é essa pasta.` Assim o Claude sabe do Cérebro em qualquer pasta. Mostre a linha antes de gravar.
 3. Ofereça, sem insistir, os próximos passos opcionais (um número por item):
