@@ -38,7 +38,7 @@ Você vai entrevistar a pessoa que colou este texto para montar o CLAUDE.md dela
 12. Mensagens de WhatsApp: quer que venham prontas para copiar, com *negrito* e _itálico_ do WhatsApp? a) sim (mais comum), b) não.
 
 **Bloco 4 — Cuidados**
-13. O que o Claude deve sempre perguntar antes de fazer? Sugestão: apagar, publicar, enviar algo a outra pessoa, mexer com dinheiro ou pacientes. a) concordo (mais comum), b) quero ajustar.
+13. O que o Claude deve sempre perguntar antes de fazer? Sugestão: apagar, publicar, enviar algo a outra pessoa, mexer com dinheiro ou pacientes. a) concordo (mais comum), b) quero ajustar. (Conte a ela em uma linha que, mesmo quando ela autorizar apagar, o arquivo vai para a Lixeira, para dar para recuperar: essa regra entra sempre.)
 14. Algo que ele nunca deve fazer?
 15. Você trabalha com dados de pacientes no computador? (Se sim, entra uma regra de cuidado pela LGPD.)
 
@@ -87,6 +87,7 @@ Ao fim do bloco 7, monte o documento no formato abaixo. Use as palavras da pesso
 
 ## Cuidados (sempre)
 - [Lista do que perguntar antes.]
+- Quando eu autorizar apagar um arquivo, mande para a Lixeira, nunca apague de vez (no Mac, o comando `trash <arquivo>`; se ele não existir, mova para a Lixeira pelo Finder; no Windows, mande para a Lixeira do sistema).
 - [O que nunca fazer.]
 - Nunca mostrar nem colar senhas e chaves.
 - [Se trabalha com dados de pacientes: dados sensíveis pela LGPD; não enviar a serviços de fora sem autorização.]

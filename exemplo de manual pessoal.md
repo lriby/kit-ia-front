@@ -23,6 +23,7 @@
 
 ## Cuidados (sempre)
 - Antes de apagar, publicar ou enviar algo a outra pessoa, me pergunte.
+- Quando eu autorizar apagar um arquivo, mande para a Lixeira, nunca apague de vez (no Mac, o comando `trash <arquivo>`; se ele não existir, mova para a Lixeira pelo Finder; no Windows, mande para a Lixeira do sistema).
 - O que mexe com dinheiro ou com pacientes: avise antes, com clareza, e só faça com o meu sim.
 - Nunca mostrar nem colar senhas e chaves (arquivos .env). Elas ficam só no cofre ou no .env.
 - Dados de pacientes são dados sensíveis (LGPD): não enviar para serviços de fora sem eu autorizar.
