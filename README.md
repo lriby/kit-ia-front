@@ -33,7 +33,7 @@ _Sem VS Code? Também funciona no app do Claude (claude.ai/download), na aba **C
   - **/handoff:** quando a conversa ficar longa, gera o resumo para continuar numa conversa nova.
 
 ## Bom saber
-- **Dados de pacientes não entram** no segundo cérebro (LGPD): ficam no sistema do consultório. E não cole dados de pacientes nas conversas com o Claude. A exceção é o prontuário: peça o consentimento do paciente para gravar a consulta e para usar uma ferramenta de IA no resumo, e tire CPF, telefone, e-mail e endereço da transcrição antes de colar.
+- **Dados de pacientes não entram** no segundo cérebro (LGPD): ficam no sistema do consultório. E não cole dados de pacientes nas conversas com o Claude. A exceção é o prontuário: peça o consentimento do paciente para gravar a consulta e para usar uma ferramenta de IA no resumo.
 - **Privacidade da sua conta:** antes de usar o Claude com qualquer coisa de paciente, abra claude.ai/settings/data-privacy-controls (Configurações › Privacidade) e desligue a chave de ajudar a melhorar os modelos (em inglês, *Help improve our AI models*), a opção que deixa as suas conversas serem usadas para treinar os modelos.
 - **A IA pode inventar** números, estudos e referências com toda a confiança. Confira antes de usar com paciente ou em conteúdo.
 - O arquivo "exemplo de manual pessoal" mostra como fica um manual pronto.
