@@ -1,0 +1,11 @@
+{
+  "readableLineLength": true,
+  "userIgnoreFilters": [
+    ".sistema/",
+    "modelos/"
+  ],
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "0-entrada",
+  "showInlineTitle": false
+}

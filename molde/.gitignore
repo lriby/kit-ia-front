@@ -1,0 +1,30 @@
+# Mac
+.DS_Store
+._*
+
+# Obsidian: só o estado da janela
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Segredos
+.env
+.env.*
+*.key
+*.pem
+
+# Páginas das rotinas (refeitas a cada vez)
+paginas/
+
+# Pesados
+*.mp4
+*.mov
+*.zip
+*.dmg
+
+# Leitura do WhatsApp (só deste Mac)
+.sistema/tmp/
+.sistema/cache/
+.sistema/ultima-leitura-whatsapp
+__pycache__/

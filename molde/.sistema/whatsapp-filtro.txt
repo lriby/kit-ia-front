@@ -1,0 +1,15 @@
+# O que do WhatsApp NÃO vai para o Cérebro. O "fecha o dia" lê este arquivo toda vez.
+# Para acrescentar, escreva uma linha nova começando com "- ".
+
+## Nunca entra
+- Fofoca e comentários sobre a vida de outras pessoas.
+- Desabafos irritados e julgamentos sobre alguém.
+- Conversa de rotina (bom dia, figurinha, "ok", "chegou?").
+- Senhas, códigos de verificação, dados de cartão, documentos.
+{{o que ela disse que nunca entra, uma linha cada}}
+
+## Entra
+- Combinados (quem ficou de fazer o quê, até quando), datas, decisões, endereços de compromissos, ideias dela, fatos novos sobre pessoas que já têm nota.
+
+## Quando misturar
+- Mensagem com algo útil e algo daqui de cima: guarda só o fato útil, em tom neutro.
