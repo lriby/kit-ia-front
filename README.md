@@ -27,6 +27,7 @@ _Sem VS Code? Também funciona no app do Claude (claude.ai/download), na aba **C
 ## Depois
 - **Parou no meio?** Abra o Claude de novo e escreva **continua a montagem do meu cérebro**. O progresso fica salvo.
 - **Saiu versão nova do kit?** Escreva **atualiza o kit do Front**.
+- **Quer conferir se ficou tudo certo?** Depois da montagem, escreva **confere o meu kit do Front**. O Claude olha tudo, sem mudar nada, e diz o que vale ajustar.
 - **Skills prontas:** o kit traz 3 "POPs" prontos para o Claude. Para instalar, escreva **instala as skills prontas do kit do Front**. Funcionam a partir da próxima conversa.
   - **/prontuario:** cole a transcrição da consulta e receba o resumo para o prontuário.
   - **/relatorio:** do prontuário, gera uma apresentação bonita para enviar ao paciente.
@@ -53,10 +54,12 @@ Você está lendo isto porque a pessoa pediu para instalar, atualizar ou usar o 
 4. Baixe, dentro da pasta Documentos:
    - Com git: `git clone https://github.com/lriby/kit-ia-front.git "Kit IA do Front"`.
    - Sem git (não instale o git agora): baixe `https://github.com/lriby/kit-ia-front/archive/refs/heads/main.zip` e descompacte com `ditto -x -k <zip> .` no Mac (o `unzip` do Mac quebra nos arquivos com acento no nome) ou com `Expand-Archive` do PowerShell no Windows. Renomeie a pasta `kit-ia-front-main` para `Kit IA do Front` e apague o zip.
-5. Confira o que chegou: `README.md`, `1 - Monte seu CLAUDE.md.md`, `2 - Monte seu Cérebro.md`, `exemplo de manual pessoal.md` e as pastas `molde`, `rotinas` e `skills-prontas`. Se faltar algo, apague o que baixou e baixe de novo.
+5. Confira o que chegou: `README.md`, `1 - Monte seu CLAUDE.md.md`, `2 - Monte seu Cérebro.md`, `3 - Confira se deu tudo certo.md`, `exemplo de manual pessoal.md` e as pastas `molde`, `rotinas` e `skills-prontas`. Se faltar algo, apague o que baixou e baixe de novo.
 6. Comece: se não existir `~/.claude/CLAUDE.md` (ou se ele ainda for o modelo, com os `[colchetes]` sem preencher), siga `1 - Monte seu CLAUDE.md.md`; se existir preenchido, siga `2 - Monte seu Cérebro.md`. Os dois estão na pasta do kit e foram escritos para você.
 
 **Atualizar:** se a pasta do kit tiver `.git`, `git -C "<pasta do kit>" pull`; se não, baixe o zip de novo (como em "Instalar") e substitua os arquivos, **preservando** o `progresso.md`. Conte em uma linha o que mudou. Depois compare `rotinas/` e `skills-prontas/` do kit com as pastas de mesmo nome em `~/.claude/skills/`: o que estiver instalado e diferente, ofereça atualizar (só com o sim dela), repondo o que já tinha sido preenchido no lugar dos `{{ }}` e sem mexer no `artefato.txt`.
+
+**Conferir:** siga `3 - Confira se deu tudo certo.md`, na pasta do kit. Se o arquivo não existir, atualize o kit antes (como em "Atualizar").
 
 **Continuar a montagem:** leia o `progresso.md` da pasta do kit e siga o `2 - Monte seu Cérebro.md` de onde parou.
 

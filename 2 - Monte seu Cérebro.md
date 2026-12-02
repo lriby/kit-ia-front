@@ -198,5 +198,5 @@ Depois: `cd "<pasta do Cérebro>" && git add -A && git commit -m "Primeiros test
    - Ver o Cérebro no celular (Obsidian no celular + sincronização).
    - Uma rotina automática (ex.: fechamento da semana toda sexta). Atenção: o comando /schedule roda na nuvem e não enxerga a pasta do Cérebro nem as rotinas instaladas neste computador; só serve depois da cópia no GitHub. Sem isso, a rotina automática é uma tarefa agendada do app do Claude para computador, que roda com o computador ligado e o app aberto.
    - Ligar a segunda conta do Google.
-4. Última mensagem: um resumo de 5 linhas do que ela tem agora, o link (ou o arquivo) do painel e as frases para lembrar ("guarda isso", "feito: …", "bom dia", "fecha o dia", "sextou").
+4. Última mensagem: um resumo de 5 linhas do que ela tem agora, o link (ou o arquivo) do painel e as frases para lembrar ("guarda isso", "feito: …", "bom dia", "fecha o dia", "sextou") e, para conferir se ficou tudo certo, "confere o meu kit do Front".
 5. Atualize `progresso.md` como **concluído**.
