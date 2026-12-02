@@ -14,7 +14,7 @@ Quando acionado, gere um documento markdown completo que permita retomar o traba
 - O documento precisa ser autossuficiente: quem ler só ele deve conseguir continuar o trabalho.
 - Inclua números, nomes e decisões reais. Nada genérico.
 - Nunca inclua dados que identifiquem pacientes (nome, contato, CPF, exames ligados a alguém): descreva o caso sem identificação.
-- Onde salvar: no Claude Code (VS Code ou aba Code do app), grave como `HANDOFF.md` na pasta aberta; se já existir um, não apague o que está lá: ponha este handoff no topo, com a data, e mantenha as pendências antigas. No chat (claude.ai), gere o arquivo `.md` para download.
+- Onde salvar: no Claude Code (VS Code ou aba Code do app), grave como `HANDOFF.md` na pasta aberta. Ele tem sempre uma página só: se já existir um, mova o conteúdo antigo inteiro para o topo de `HISTORICO.md`, na mesma pasta (crie se não existir; o mais recente fica em cima), e grave o novo no lugar. As pendências do antigo que continuam abertas entram no novo, na seção 6. Não apague nada: o antigo fica no `HISTORICO.md`. No chat (claude.ai), gere o arquivo `.md` para download.
 
 ## Estrutura do documento
 
@@ -43,8 +43,8 @@ Onde exatamente paramos. O que está pronto, o que está incompleto.
 ## 5. Próximos passos
 Lista ordenada e acionável do que fazer a seguir. Seja específico.
 
-## 6. Perguntas em aberto
-Coisas que ainda precisam de decisão ou investigação antes de avançar.
+## 6. Pendências e perguntas em aberto
+O que ficou para depois (cada item com a frase que a pessoa pode dizer ao Claude para retomar) e o que ainda precisa de decisão antes de avançar.
 
 ## 7. Materiais relevantes
 Textos, tabelas, copies ou qualquer outro conteúdo produzido na sessão que a próxima sessão vai precisar.

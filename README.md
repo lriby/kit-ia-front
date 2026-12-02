@@ -16,7 +16,7 @@ Você precisa do plano **Pro** do Claude (ou maior).
 4. No VS Code: **Arquivo → Abrir Pasta…** (*File → Open Folder…*) → **Documentos** → **Abrir**. Se ele perguntar se você confia nos autores da pasta, clique em **Sim, confio nos autores** (*Yes, I trust the authors*). Se o computador perguntar se o VS Code pode acessar a pasta Documentos, clique em **Permitir**.
 5. No Claude, escreva:
 
-   **Instala o kit do Front (github.com/lriby/kit-ia-front) e me conduz.**
+   **Lê as instruções de github.com/lriby/kit-ia-front, instala o kit do Front e me conduz.**
 
 Pronto. Ele baixa o kit para a sua pasta Documentos e começa pelo manual pessoal.
 
@@ -34,7 +34,7 @@ _Sem VS Code? Também funciona no app do Claude (claude.ai/download), na aba **C
 
 ## Bom saber
 - **Dados de pacientes não entram** no segundo cérebro (LGPD): ficam no sistema do consultório. E não cole dados de pacientes nas conversas com o Claude. A exceção é o prontuário: peça o consentimento do paciente para gravar a consulta e para usar uma ferramenta de IA no resumo, e tire sobrenome, CPF, telefone, e-mail e endereço da transcrição antes de colar (o nome completo você põe depois, no sistema do consultório).
-- **Privacidade da sua conta:** antes de usar o Claude com qualquer coisa de paciente, abra claude.ai/settings/data-privacy-controls e desligue a opção que deixa as suas conversas serem usadas para treinar os modelos.
+- **Privacidade da sua conta:** antes de usar o Claude com qualquer coisa de paciente, abra claude.ai/settings/data-privacy-controls (Configurações › Privacidade) e desligue a chave de ajudar a melhorar os modelos (em inglês, *Help improve our AI models*), a opção que deixa as suas conversas serem usadas para treinar os modelos.
 - **A IA pode inventar** números, estudos e referências com toda a confiança. Confira antes de usar com paciente ou em conteúdo.
 - O arquivo "exemplo de manual pessoal" mostra como fica um manual pronto.
 
@@ -54,7 +54,7 @@ Você está lendo isto porque a pessoa pediu para instalar, atualizar ou usar o 
    - Com git: `git clone https://github.com/lriby/kit-ia-front.git "Kit IA do Front"`.
    - Sem git (não instale o git agora): baixe `https://github.com/lriby/kit-ia-front/archive/refs/heads/main.zip` e descompacte com `ditto -x -k <zip> .` no Mac (o `unzip` do Mac quebra nos arquivos com acento no nome) ou com `Expand-Archive` do PowerShell no Windows. Renomeie a pasta `kit-ia-front-main` para `Kit IA do Front` e apague o zip.
 5. Confira o que chegou: `README.md`, `1 - Monte seu CLAUDE.md.md`, `2 - Monte seu Cérebro.md`, `exemplo de manual pessoal.md` e as pastas `molde`, `rotinas` e `skills-prontas`. Se faltar algo, apague o que baixou e baixe de novo.
-6. Comece: se não existir `~/.claude/CLAUDE.md`, siga `1 - Monte seu CLAUDE.md.md`; se existir, siga `2 - Monte seu Cérebro.md`. Os dois estão na pasta do kit e foram escritos para você.
+6. Comece: se não existir `~/.claude/CLAUDE.md` (ou se ele ainda for o modelo, com os `[colchetes]` sem preencher), siga `1 - Monte seu CLAUDE.md.md`; se existir preenchido, siga `2 - Monte seu Cérebro.md`. Os dois estão na pasta do kit e foram escritos para você.
 
 **Atualizar:** se a pasta do kit tiver `.git`, `git -C "<pasta do kit>" pull`; se não, baixe o zip de novo (como em "Instalar") e substitua os arquivos, **preservando** o `progresso.md`. Conte em uma linha o que mudou. Depois compare `rotinas/` e `skills-prontas/` do kit com as pastas de mesmo nome em `~/.claude/skills/`: o que estiver instalado e diferente, ofereça atualizar (só com o sim dela), repondo o que já tinha sido preenchido no lugar dos `{{ }}` e sem mexer no `artefato.txt`.
 

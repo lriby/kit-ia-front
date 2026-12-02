@@ -33,7 +33,7 @@ Cada pedido refaz a semana inteira do zero, lendo as fontes de novo. O fechament
 Nada inventado: cada item precisa vir de uma fonte lida. Na dúvida, deixar de fora.
 
 ## 4. Gravar no Cérebro
-Nota `diario/AAAA-MM-DD Fechamento da semana.md` com a data da **sexta-feira da semana**, seja qual for o dia do pedido: assim cada semana tem uma nota só. Se já existe, reescrever inteira. Pelo modelo `modelos/fechamento-semanal.md`, com `[[ligações]]` para as notas de projeto, pessoa e reunião. Depois: `cd ~/Cerebro && git add -A && git commit -m "Fechamento da semana AAAA-MM-DD"`.
+Nota `diario/AAAA-MM-DD Fechamento da semana.md` com a data da **sexta-feira da semana**, seja qual for o dia do pedido: assim cada semana tem uma nota só. Se já existe, reescrever inteira. Pelo modelo `modelos/fechamento-semanal.md`, com `[[ligações]]` para as notas de projeto, pessoa e reunião. Depois: `cd "$HOME/Cerebro" && git add -A && git commit -m "Fechamento da semana AAAA-MM-DD"`.
 
 As 3 prioridades sugeridas, quando a pessoa concordar, vão para o painel (rotina `painel`).
 

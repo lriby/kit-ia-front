@@ -21,7 +21,7 @@ Pasta do Cérebro: `~/Cerebro`. Dia combinado: {{dia e hora}}.
 1. Leia o rascunho mais recente. Faça só as caixas marcadas ou os números que a pessoa disse (ou todas, se ela disser "aplica tudo").
 2. Mover com `git mv`; arquivar em `4-arquivo/<pasta de origem>/`; nunca apagar. Acerte as ligações.
 3. Marque no rascunho o que foi feito (`- [x] ... feito`).
-4. `cd ~/Cerebro && git add -A && git commit -m "Revisão semanal AAAA-MM-DD"`.
+4. `cd "$HOME/Cerebro" && git add -A && git commit -m "Revisão semanal AAAA-MM-DD"`.
 5. Grave as 3 prioridades que a pessoa escolheu na seção "Prioridades da semana" do `Quente.md` e atualize o painel (rotina `painel`).
 6. Responda com o que mudou, em 3 linhas.
 

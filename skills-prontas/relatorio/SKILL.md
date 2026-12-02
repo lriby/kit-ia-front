@@ -74,14 +74,14 @@ Estilo iOS/Notion: limpo, neutro, espaçado, tipografia clara.
 - Gap entre cards: 12px
 - Ícones: emoji simples (✅ ⚠️ 📅 💊 📋) ou SVG inline minimalista
 
-**Animação:**
-- Fade-in suave nos cards ao carregar (opacity 0 → 1, translateY 8px → 0, staggered por 80ms)
+**Sem animação e sem script:**
+- O paciente costuma abrir o arquivo pela pré-visualização do WhatsApp ou do celular, que não roda script nem animação. Tudo tem de aparecer pronto, sem depender deles: nada de cards começando invisíveis (opacity 0) para aparecer depois.
 
 ---
 
 ## Estrutura do HTML
 
-Gere um arquivo HTML completo, autocontido, sem dependências externas.
+Gere um arquivo HTML completo, autocontido, sem dependências externas e sem `<script>`.
 
 ```
 <!DOCTYPE html>
@@ -91,16 +91,13 @@ Gere um arquivo HTML completo, autocontido, sem dependências externas.
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Relatório — [Primeiro nome]</title>
   <style>
-    /* Reset, variáveis, layout, cards, tipografia, animações */
+    /* Reset, variáveis, layout, cards, tipografia */
   </style>
 </head>
 <body>
   <!-- Cabeçalho com nome e data -->
   <!-- Cards por seção: Situação Atual, Orientações, Suplementação, Pendências, Próximos Passos -->
   <!-- Rodapé discreto com nome do nutricionista se disponível -->
-  <script>
-    /* Animação de entrada staggered nos cards */
-  </script>
 </body>
 </html>
 ```
@@ -111,5 +108,5 @@ Gere um arquivo HTML completo, autocontido, sem dependências externas.
 
 Nome do arquivo: `relatorio_[primeiro_nome].html`.
 
-- **No Claude Code (VS Code ou aba Code do app):** na primeira vez, pergunte em que pasta do consultório ela guarda os materiais dos pacientes (ex.: Documentos › Consultório › Relatórios) e salve lá, nunca dentro do segundo cérebro (`~/Cerebro`). Diga onde salvou, em linguagem simples, e ofereça abrir no navegador para ela conferir antes de enviar.
+- **No Claude Code (VS Code ou aba Code do app):** na primeira vez, pergunte em que pasta do consultório ela guarda os materiais dos pacientes (ex.: Documentos › Consultório › Relatórios) e salve lá, nunca dentro do segundo cérebro (`~/Cerebro`). Com o sim dela, anote essa pasta no manual pessoal (`~/.claude/CLAUDE.md`, na tabela "Onde fica cada coisa" ou numa linha "Relatórios de pacientes: <pasta>"), para não perguntar de novo; nas próximas vezes, use a pasta anotada. Diga onde salvou, em linguagem simples, e ofereça abrir no navegador para ela conferir antes de enviar.
 - **No chat (claude.ai):** gere o arquivo para download.

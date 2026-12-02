@@ -11,7 +11,7 @@ Substitui um app de tarefas. **As tarefas moram nas notas do Cérebro** (`~/Cere
 - Tarefa de um projeto: na seção "Próximos passos" da nota do projeto, em ordem. A primeira caixa aberta é o **próximo passo**.
 - Tarefa solta (não é de projeto): na seção "Tarefas soltas" do `Quente.md`.
 - Prazo, quando houver, no fim da linha: `- [ ] Pedir orçamento da diagramação · até 2026-11-20`.
-- "Feito: X": achar a caixa (`grep -rn "\- \[ \]" ~/Cerebro`), marcar `- [x]` e acrescentar ` · feito 2026-11-10`. Se houver dúvida entre duas, perguntar.
+- "Feito: X": achar a caixa (`grep -rn "\- \[ \]" "$HOME/Cerebro"`), marcar `- [x]` e acrescentar ` · feito 2026-11-10`. Se houver dúvida entre duas, perguntar.
 - Prioridades da semana: seção "Prioridades da semana" do `Quente.md` (3 itens). Vêm da revisão semanal ou do /sextou, quando a pessoa concorda.
 
 ## 1. Juntar
@@ -40,7 +40,7 @@ Nada inventado; o que não tiver fonte fica de fora (lista vazia `[]` vira uma m
 - A URL fica em `artefato.txt` (nesta pasta). Se existe: publicar com `action: publish` e `url`; ler antes (`action: read`) se a conversa ainda não leu nem publicou esse artefato. Se não existe ou não abre mais: publicar um novo (ícone `list`), gravar a URL em `artefato.txt` e oferecer fixar na barra lateral do claude.ai.
 - Sem a ferramenta de publicar páginas (Artifact) nesta conversa: gravar o HTML em `~/Cerebro/paginas/painel.html` (mesmo arquivo sempre, substituindo) e abrir no navegador (`open` no Mac, `start` no Windows). Comece o arquivo por `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">` (o modelo não traz esse começo e, sem ele, os acentos saem trocados no Safari).
 - Nunca criar outro painel e nunca apagar sem a pessoa pedir.
-- Se mudou alguma nota (ex.: "feito: …"): `cd ~/Cerebro && git add -A && git commit -m "Painel: <resumo>"`.
+- Se mudou alguma nota (ex.: "feito: …"): `cd "$HOME/Cerebro" && git add -A && git commit -m "Painel: <resumo>"`.
 
 ## 4. Responder
 Link do painel e, em até 4 linhas numeradas, o que mais pede atenção agora.

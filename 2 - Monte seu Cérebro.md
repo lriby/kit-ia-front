@@ -46,7 +46,7 @@ Faça em **4 blocos**, um por mensagem, esperando cada resposta. Adapte ao que e
 
 **Bloco A. Trabalho e vida**
 1. Como você trabalha hoje (consultório, online, clínica, empresa, conteúdo, cursos, equipe)? Em uma ou duas frases.
-2. Quais são as "frentes" que não acabam nunca? Isso vira as **áreas**. Sugira as comuns e peça para ela escolher e completar: Consultório (atendimento e agenda), Captação e vendas, Conteúdo e Instagram, Finanças do negócio, Equipe, Estudos e atualização, Pessoal (saúde, casa, família).
+2. Quais são as "frentes" que não acabam nunca? Isso vira as **áreas**. Sugira as comuns e peça para ela escolher e completar: Atendimento (consultório ou online, agenda), Captação e vendas, Conteúdo e Instagram, Finanças do negócio, Equipe, Estudos e atualização, Pessoal (saúde, casa, família).
 3. O que está em andamento agora, com começo e fim? Isso vira os **projetos**. Exemplos: lançar um e-book, montar um grupo de acompanhamento, mudar de consultório, organizar o financeiro, um curso que está fazendo. Para cada um: tem prazo?
 4. Que assuntos você estuda ou gosta de juntar referências? Isso vira os **recursos**. Exemplos: nutrição clínica, esportiva, comportamental, materno-infantil, fitoterapia, marketing, vendas, gestão, livros.
 
@@ -54,7 +54,7 @@ Faça em **4 blocos**, um por mensagem, esperando cada resposta. Adapte ao que e
 5. Quem são as pessoas mais presentes no seu trabalho e na sua vida (sócios, equipe, secretária, parceiros, colegas, mentores, família)? Só nome e quem é; de 5 a 15 nomes bastam.
 6. Explique em uma frase a regra dos pacientes (não entram com identificação; ficam no sistema do consultório) e pergunte: quer um lugar para **casos clínicos sem identificação**, para estudar ou virar conteúdo? Se sim, crie `3-recursos/casos-clinicos/`.
 
-**Bloco C. Google e ferramentas**
+**Bloco C. Google e ferramentas** (são mais de 4 perguntas: divida em duas mensagens, ou pule o que ela já respondeu)
 7. Qual a sua conta do Google principal? Tem mais de uma (pessoal e do consultório)?
 8. O que você usa do Google: Gmail, Agenda, Drive, Docs, Planilhas?
 8b. Que e-mails são importantes para você (de quem, sobre o quê)? Ex.: parceiros, contadora, plataforma de cursos, pacientes pedindo retorno.
@@ -64,8 +64,8 @@ Faça em **4 blocos**, um por mensagem, esperando cada resposta. Adapte ao que e
 
 **Bloco D. Como você quer usar**
 11. Como você captura ideias hoje? (Notas do celular, áudio para si mesma, papel, WhatsApp…)
-12. O que você gostaria que o Cérebro fizesse por você? Dê exemplos: uma página com prioridades, projetos e tarefas; um resumo da manhã com a agenda e os e-mails importantes; fechar o dia anotando o que aconteceu; um fechamento da semana na sexta; lembrar combinados; guardar ideias de conteúdo; achar estudos e anotações antigas.
-13. Que dia e horário funcionam para a revisão semanal (15 minutos)?
+12. O que você gostaria que o Cérebro fizesse por você? Dê exemplos: uma página com prioridades, projetos e tarefas; um resumo da manhã com a agenda e os e-mails importantes; fechar o dia anotando o que aconteceu; uma revisão semanal de 15 minutos para arrumar o Cérebro; um fechamento da semana na sexta; lembrar combinados; guardar ideias de conteúdo; achar estudos e anotações antigas.
+13. Se quiser a revisão semanal: que dia e horário funcionam (15 minutos)?
 14. Tem algo que **nunca** deve entrar no Cérebro, além dos dados de pacientes? (Ex.: dinheiro pessoal, assuntos de família.)
 
 Ao fim, devolva um **resumo de uma tela** do que entendeu (áreas, projetos, recursos, pessoas, ferramentas, rotinas, o que não entra) e pergunte se está certo. Grave o resumo em `progresso.md`.
@@ -123,7 +123,7 @@ O Claude se liga ao Google por "conectores" da conta dela no claude.ai (vale par
 1. Confira se já estão ligados: procure ferramentas de Gmail, Google Calendar e Google Drive entre as suas. Se estiverem, teste direto (passo 3).
 2. Se não estiverem, guie:
    - Abrir **claude.ai/customize/connectors** no navegador: é a tela de Conectores. Se o link não abrir: claude.ai → clicar no **nome dela** no canto de baixo à esquerda → procurar **Conectores** (em Personalizar ou em Configurações).
-   - Ligar, um de cada vez, **Gmail**, **Google Agenda** (Calendar) e **Google Drive**, clicando em **Conectar** e entrando com a conta indicada na pergunta 7. Na tela do Google, marcar as permissões e **Permitir**.
+   - Ligar, um de cada vez, **Gmail**, **Google Agenda** (Calendar) e **Google Drive**, clicando no **+** ao lado de Conectores, se o serviço não estiver na lista, e depois em **Conectar** (*Connect*; às vezes *Install*), e entrando com a conta indicada na pergunta 7. Na tela do Google, marcar as permissões e **Permitir**.
    - Se ela tem duas contas, ligue a principal primeiro; a outra fica para depois, e só se ela quiser.
    - Depois de ligar, ela precisa **abrir uma conversa nova** do Claude na mesma janela da montagem e escrever "continua a montagem do meu cérebro" para você enxergar. Grave em `progresso.md` que a próxima etapa é testar o Google.
    - Se a tela dela for diferente da descrita (os menus mudam), peça um print e guie pelo que aparece.
@@ -149,10 +149,10 @@ O Claude se liga ao Google por "conectores" da conta dela no claude.ai (vale par
 O leitor é `~/Cerebro/.sistema/extrair-whatsapp.py`: ele lê uma **cópia** do WhatsApp do Mac (o app não é tocado), só das conversas escolhidas, e o "fecha o dia" usa o que veio. Um passo por mensagem:
 1. **WhatsApp no Mac**: confira `ls /Applications | grep -i whatsapp`. Se não tiver, guie: App Store → "WhatsApp Messenger" → Obter → abrir → no celular, WhatsApp → Configurações → Dispositivos conectados → Conectar dispositivo → ler o QR code. Espere ela dizer que as conversas apareceram no Mac.
 2. **Permissão**: o Mac protege a pasta do WhatsApp. Guie: Ajustes do Sistema → Privacidade e Segurança → **Acesso Total ao Disco** → ligar a chave do app em que ela está usando o Claude (**Visual Studio Code**, se usa o VS Code; **Claude**, se usa a aba Code do app; se não estiver na lista, clicar em **+** e escolher em Aplicativos). O Mac vai pedir para reabrir o app: grave em `progresso.md` antes; ela reabre e diz "continua a montagem do meu cérebro".
-3. **Testar**: `python3 -I ~/Cerebro/.sistema/extrair-whatsapp.py --buscar "<primeiro nome de alguém da equipe que ela citou>"`. Se der "sem permissão", volte ao passo 2.
-4. **Escolher**: peça os nomes das conversas que ela quer (sócios, equipe, fornecedores; nenhuma de paciente). Para cada nome, confira a grafia com `python3 -I ~/Cerebro/.sistema/extrair-whatsapp.py --buscar "parte do nome"`; se vier mais de uma, pergunte qual é. Não use `--listar` para isso: ele traz os nomes de todas as conversas, inclusive de pacientes. No `~/Cerebro/.sistema/whatsapp-conversas.txt`: `modo: escolhidas`, uma conversa por linha com o nome **exatamente** como veio na busca e, em `eu:`, o nome dela.
+3. **Testar**: `python3 -I "<pasta do Cérebro>/.sistema/extrair-whatsapp.py" --buscar "<primeiro nome de alguém da equipe que ela citou>"`. Se der "sem permissão", volte ao passo 2.
+4. **Escolher**: peça os nomes das conversas que ela quer (sócios, equipe, fornecedores; nenhuma de paciente). Para cada nome, confira a grafia com `python3 -I "<pasta do Cérebro>/.sistema/extrair-whatsapp.py" --buscar "parte do nome"`; se vier mais de uma, pergunte qual é. Não use `--listar` para isso: ele traz os nomes de todas as conversas, inclusive de pacientes. No `~/Cerebro/.sistema/whatsapp-conversas.txt`: `modo: escolhidas`, uma conversa por linha com o nome **exatamente** como veio na busca e, em `eu:`, o nome dela.
 5. **Filtro**: preencha `~/Cerebro/.sistema/whatsapp-filtro.txt` com o que nunca entra (pergunta 14 e dados de pacientes). Mostre as regras em 3 linhas e pergunte se quer acrescentar algo.
-6. **Primeira leitura**: `python3 -I ~/Cerebro/.sistema/extrair-whatsapp.py "$(date -v-1d '+%Y-%m-%dT%H:%M:%S')" ~/.cerebro-whatsapp/tmp/whatsapp` (saída fora do Cérebro de propósito: ele pode estar na nuvem), leia os arquivos gerados e mostre, em até 5 linhas, o que **guardaria** (combinados, datas, decisões), sem gravar ainda. Ajuste o filtro se preciso. Depois apague `~/.cerebro-whatsapp/tmp/whatsapp` e grave a data e hora de agora em `~/Cerebro/.sistema/ultima-leitura-whatsapp` (formato `AAAA-MM-DDTHH:MM:SS`).
+6. **Primeira leitura**: `python3 -I "<pasta do Cérebro>/.sistema/extrair-whatsapp.py" "$(date -v-1d '+%Y-%m-%dT%H:%M:%S')" ~/.cerebro-whatsapp/tmp/whatsapp` (saída fora do Cérebro de propósito: ele pode estar na nuvem), leia os arquivos gerados e mostre, em até 5 linhas, o que **guardaria** (combinados, datas, decisões), sem gravar ainda. Ajuste o filtro se preciso. Depois apague `~/.cerebro-whatsapp/tmp/whatsapp` e grave a data e hora de agora em `~/Cerebro/.sistema/ultima-leitura-whatsapp` (formato `AAAA-MM-DDTHH:MM:SS`).
 7. Diga a ela: para mudar depois, é só pedir "inclui a conversa X no WhatsApp" ou "tira a conversa Y".
 
 ## Etapa 8. Rotinas e painel
@@ -160,7 +160,7 @@ Sem app de tarefas: **as tarefas moram nas notas** (caixinhas nos projetos e em 
 
 1. Instale só as que ela quis na pergunta 12 (na dúvida, as cinco; dá para desligar depois): `mkdir -p ~/.claude/skills && cp -R rotinas/<nome> ~/.claude/skills/`. Se já existir uma habilidade com o mesmo nome em `~/.claude/skills/`, não sobrescreva: pergunte.
    Ofereça também as **skills prontas** da pasta `skills-prontas/` (prontuário, relatório para o paciente e handoff), instaladas do mesmo jeito (`cp -R skills-prontas/<nome> ~/.claude/skills/`). Se ela instalar prontuário ou relatório, diga em até três linhas: consentimento do paciente para gravar a consulta e para usar IA no resumo; tirar sobrenome, CPF, telefone, e-mail e endereço da transcrição antes de colar; e desligar, em claude.ai/settings/data-privacy-controls, o uso das conversas para treinar os modelos.
-2. Em cada `~/.claude/skills/<nome>/SKILL.md`, troque os `{{ }}` (o nome dela e, na revisão semanal, o dia e a hora) e troque todo `~/Cerebro` pelo caminho real da pasta do Cérebro, se ela não ficou na pasta pessoal (agendas e critério de e-mail não vão aqui: as rotinas leem da seção "Google" do `~/Cerebro/CLAUDE.md`). No `assets/modelo.html` do painel, troque só o `{{NOME}}` do título; o resto do conteúdo é exemplo e cada rotina troca na hora.
+2. Em cada `~/.claude/skills/<nome>/SKILL.md`, troque os `{{ }}` (o nome dela e, na revisão semanal, o dia e a hora) e troque todo `$HOME/Cerebro` e todo `~/Cerebro` pelo caminho real da pasta do Cérebro escrito a partir de `$HOME`, sem `~` (ex.: `$HOME/Library/Mobile Documents/com~apple~CloudDocs/Cerebro`), se ela não ficou na pasta pessoal. Nos comandos das rotinas o caminho já está entre aspas: mantenha as aspas, porque a pasta da nuvem tem espaço no nome e, sem elas, o comando quebra; e o `~` não funciona dentro de aspas, por isso o `$HOME`. Depois confira com `grep -n "Cerebro" ~/.claude/skills/<nome>/SKILL.md` que todo comando com o caminho ficou entre aspas (agendas e critério de e-mail não vão aqui: as rotinas leem da seção "Google" do `~/Cerebro/CLAUDE.md`). No `assets/modelo.html` do painel, troque só o `{{NOME}}` do título; o resto do conteúdo é exemplo e cada rotina troca na hora.
 3. Explique em uma linha cada (sem mostrar tudo de uma vez se ela parecer cansada):
    - **Painel**: "painel" → uma página com as prioridades da semana, os projetos e o próximo passo de cada um, a semana e as tarefas. "Feito: …" marca uma tarefa.
    - **Bom dia**: "bom dia" → uma página com o dia desenhado e o que precisa dela.
@@ -179,7 +179,7 @@ Peça para ela testar 4 frases, uma de cada vez, e mostre o resultado (no VS Cod
 2. "Anota que a [pessoa da equipe ou parceira] me falou que [algo]" → completa a nota da pessoa.
 3. "O que eu tenho essa semana?" → responde pelo `Quente.md` e pela Agenda.
 4. "O que eu sei sobre [um projeto]?" → junta as notas e cita de onde veio.
-Depois: `cd ~/Cerebro && git add -A && git commit -m "Primeiros testes"`.
+Depois: `cd "<pasta do Cérebro>" && git add -A && git commit -m "Primeiros testes"`.
 
 ## Etapa 10. Fechar
 1. Explique como abrir daqui para frente: abrir o Claude (VS Code ou aba Code do app) **na pasta Cerebro**. As regras ficam no `CLAUDE.md` de lá; ela não precisa lembrar de nada. Tire as linhas "Montagem do segundo cérebro em andamento" do `~/Cerebro/CLAUDE.md` e do `~/.claude/CLAUDE.md`.
