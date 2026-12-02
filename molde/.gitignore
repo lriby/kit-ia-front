@@ -28,3 +28,6 @@ paginas/
 .sistema/cache/
 .sistema/ultima-leitura-whatsapp
 __pycache__/
+
+# Ajustes do Claude só deste computador
+.claude/settings.local.json

@@ -49,7 +49,7 @@ Este é o segundo cérebro de {{NOME}}. O mapa das pastas está no `README.md`; 
 - Mover é com `git mv`. Nunca apagar notas; arquivar em `4-arquivo/`.
 - Não criar pastas novas em `2-areas/` e `3-recursos/` sem a pessoa pedir. Em `1-projetos/`, pode.
 - Sumiu algo? Está no histórico: `git log -- caminho` e `git checkout <versão> -- caminho`. Recupere e conte o que fez, em linguagem simples.
-- Ao terminar uma conversa que mudou algo: `git add -A && git commit -m "<resumo curto>"`.
+- Com o Claude aberto nesta pasta, uma versão é salva sozinha ao fim de cada resposta (gatilho em `.claude/settings.json`, mensagem "Salvo sozinho"). Mesmo assim, ao terminar algo que mudou notas: `git add -A && git commit -m "<resumo curto>"` (dá um nome melhor à versão e cobre quando o Cérebro foi mexido a partir de outra pasta).
 
 ## Nunca
 - Gravar senhas, chaves, tokens, documentos pessoais (CPF, RG, cartão) ou dados que identifiquem pacientes.
